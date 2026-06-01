@@ -1,49 +1,36 @@
-# NeEDS4BigData <img src='man/figures/logo.png' align="right" height="175" width="165" />
+# NeEDS4BigDataPy
 
 <!-- badges: start -->
-
-[![](https://www.r-pkg.org/badges/version/NeEDS4BigData)](https://cran.r-project.org/package=NeEDS4BigData)
-[![CRAN
-checks](https://badges.cranchecks.info/summary/NeEDS4BigData.svg)](https://cran.r-project.org/web/checks/check_results_NeEDS4BigData.html)
-[![r-universe status
-badge](https://Amalan-ConStat.r-universe.dev/badges/NeEDS4BigData)](https://Amalan-ConStat.r-universe.dev/NeEDS4BigData)
-
-[![](http://cranlogs.r-pkg.org/badges/grand-total/NeEDS4BigData?color=green)](https://cran.r-project.org/package=NeEDS4BigData)
-[![](http://cranlogs.r-pkg.org/badges/last-month/NeEDS4BigData?color=green)](https://cran.r-project.org/package=NeEDS4BigData)
-[![](http://cranlogs.r-pkg.org/badges/last-week/NeEDS4BigData?color=green)](https://cran.r-project.org/package=NeEDS4BigData)
 
 [![Project Status: Active - The project has reached a stable, usable
 state and is being actively
 developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![GitHub
-issues](https://img.shields.io/github/issues/Amalan-ConStat/NeEDS4BigData.svg?style=popout)](https://github.com/Amalan-ConStat/NeEDS4BigData/issues)
-
-[![codecov](https://codecov.io/gh/Amalan-ConStat/NeEDS4BigData/graph/badge.svg?token=UHFWYFPDSI)](https://codecov.io/gh/Amalan-ConStat/NeEDS4BigData)
-[![CodeFactor](https://www.codefactor.io/repository/github/Amalan-ConStat/NeEDS4BigData/badge)](https://www.codefactor.io/repository/github/Amalan-ConStat/NeEDS4BigData)
-[![](https://img.shields.io/github/languages/code-size/Amalan-ConStat/NeEDS4BigData.svg)](https://github.com/Amalan-ConStat/NeEDS4BigData)
+issues](https://img.shields.io/github/issues/Amalan-ConStat/NeEDS4BigDataPy.svg?style=popout)](https://github.com/Amalan-ConStat/NeEDS4BigDataPy/issues)
 
 [![MIT
 license](https://img.shields.io/badge/License-MIT-blue.svg)](https://lbesson.mit-license.org/)
 [![](https://img.shields.io/badge/doi-10.1007/s00362--023--01446--9-green.svg)](https://doi.org/10.1007/s00362-023-01446-9)
 <!-- badges: end -->
 
-*The R package “NeEDS4BigData” provides approaches to implement
-subsampling methods to analyse big data.*
+*The python library “NeEDS4BigDataPy” provides approaches to implement
+subsampling methods to analyse big data and is the python version of NeEDS4BigData.*
 
 ### What is “NeEDS4BigData” an abbreviation for?
 
-*Ne*w *E*xperimental *D*esign based *S*ubsampling methods *for Big
-Data*.
+*Ne*w *E*xperimental *D*esign based *S*ubsampling methods *for Big Data*.
 
-### How to engage with “NeEDS4BigData” the first time ?
+### How to engage with `NeEDS4BigDataPy` for the first time?
 
-``` r
-## Installing the package from GitHub
-devtools::install_github("Amalan-ConStat/NeEDS4BigData")
+```python
+# Installing from PyPI
+pip install NeEDS4BigDataPy
+```
 
-## Installing the package from CRAN
-install.packages("NeEDS4BigData")
+```python
+# Importing the package
+import NeEDS4BigDataPy
 ```
 
 ### Subsampling Methods
